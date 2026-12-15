@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">APM CPU 时间线双折线图</title>
+  <desc id="desc">展示 APM 两个实例的 CPU 利用率变化，并标注 ss-1 异常下探和 00:05 峰值。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f9ff"/>
+      <stop offset="100%" stop-color="#eef6f0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1f2937" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #1f2937; }
+      .title { font-size: 28px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #475569; }
+      .tick { font-size: 13px; fill: #64748b; }
+      .note-title { font-size: 15px; font-weight: 700; }
+      .note-body { font-size: 13px; fill: #334155; }
+      .legend { font-size: 13px; fill: #475569; }
+      .point-label { font-size: 12px; font-weight: 700; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="590" rx="28" fill="url(#bg)"/>
+  <rect x="36" y="30" width="1128" height="524" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="76" y="80" class="title">APM CPU 利用率趋势图</text>
+  <text x="76" y="108" class="subtitle">2026-08-03 23:00 至 2026-08-04 00:30（CST）</text>
+  <g transform="translate(76 116)">
+    <line x1="0" y1="0" x2="18" y2="0" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    <text x="28" y="5" class="legend">ss-0</text>
+    <line x1="110" y1="0" x2="128" y2="0" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+    <text x="138" y="5" class="legend">ss-1</text>
+  </g>
+  <g transform="translate(90 155)">
+    <line x1="0" y1="0" x2="0" y2="330" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="0" y1="330" x2="1000" y2="330" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="0" y1="330.0" x2="1000" y2="330.0" stroke="#e2e8f0" stroke-width="1"/>
+    <line x1="0" y1="264.0" x2="1000" y2="264.0" stroke="#e2e8f0" stroke-width="1"/>
+    <line x1="0" y1="198.0" x2="1000" y2="198.0" stroke="#e2e8f0" stroke-width="1"/>
+    <line x1="0" y1="132.0" x2="1000" y2="132.0" stroke="#e2e8f0" stroke-width="1"/>
+    <line x1="0" y1="66.0" x2="1000" y2="66.0" stroke="#e2e8f0" stroke-width="1"/>
+    <line x1="0" y1="0.0" x2="1000" y2="0.0" stroke="#e2e8f0" stroke-width="1"/>
+    <g class="tick">
+      <text x="-14" y="335.0" text-anchor="end">10</text>
+      <text x="-14" y="269.0" text-anchor="end">20</text>
+      <text x="-14" y="203.0" text-anchor="end">30</text>
+      <text x="-14" y="137.0" text-anchor="end">40</text>
+      <text x="-14" y="71.0" text-anchor="end">50</text>
+      <text x="-14" y="5.0" text-anchor="end">60+</text>
+    </g>
+    <g class="tick">
+      <text x="0.0" y="360" text-anchor="middle">23:00</text>
+      <text x="125.0" y="360" text-anchor="middle">23:20</text>
+      <text x="250.0" y="360" text-anchor="middle">23:28</text>
+      <text x="375.0" y="360" text-anchor="middle">23:50</text>
+      <text x="500.0" y="360" text-anchor="middle">00:00</text>
+      <text x="625.0" y="360" text-anchor="middle">00:05</text>
+      <text x="750.0" y="360" text-anchor="middle">00:10</text>
+      <text x="875.0" y="360" text-anchor="middle">00:20</text>
+      <text x="1000.0" y="360" text-anchor="middle">00:30</text>
+    </g>
+    <path d="M0.0,79.2 L125.0,66.0 L250.0,66.0 L375.0,52.8 L500.0,19.8 L625.0,-109.6 L750.0,6.6 L875.0,39.6 L1000.0,138.6" fill="none" stroke="#b45309" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0.0,112.2 L125.0,39.6 L250.0,310.2 L375.0,250.8 L500.0,211.2 L625.0,158.4 L750.0,217.8 L875.0,237.6 L1000.0,270.6" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#b45309" stroke="#ffffff" stroke-width="3">
+      <circle cx="0.0" cy="79.2" r="6"/>
+      <circle cx="125.0" cy="66.0" r="6"/>
+      <circle cx="250.0" cy="66.0" r="6"/>
+      <circle cx="375.0" cy="52.8" r="6"/>
+      <circle cx="500.0" cy="19.8" r="6"/>
+      <circle cx="625.0" cy="-109.6" r="7"/>
+      <circle cx="750.0" cy="6.6" r="6"/>
+      <circle cx="875.0" cy="39.6" r="6"/>
+      <circle cx="1000.0" cy="138.6" r="6"/>
+    </g>
+    <g fill="#16a34a" stroke="#ffffff" stroke-width="3">
+      <circle cx="0.0" cy="112.2" r="6"/>
+      <circle cx="125.0" cy="39.6" r="6"/>
+      <circle cx="250.0" cy="310.2" r="6"/>
+      <circle cx="375.0" cy="250.8" r="6"/>
+      <circle cx="500.0" cy="211.2" r="6"/>
+      <circle cx="625.0" cy="158.4" r="6"/>
+      <circle cx="750.0" cy="217.8" r="6"/>
+      <circle cx="875.0" cy="237.6" r="7"/>
+      <circle cx="1000.0" cy="270.6" r="6"/>
+    </g>
+    <g class="point-label">
+      <text x="625.0" y="-123.6" text-anchor="middle">76.6%</text>
+      <text x="875.0" y="223.6" text-anchor="middle">55.0%</text>
+    </g>
+    <g>
+      <line x1="250.0" y1="310.2" x2="330" y2="245" stroke="#64748b" stroke-width="1.5"/>
+      <rect x="330" y="218" width="190" height="52" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+      <text x="346" y="240" class="note-title" fill="#c2410c">23:28 ss-1 骤降</text>
+      <text x="346" y="260" class="note-body">CPU 突然下探，疑似重启或切换</text>
+    </g>
+    <g>
+      <line x1="625.0" y1="-109.6" x2="820" y2="34" stroke="#64748b" stroke-width="1.5"/>
+      <rect x="700" y="10" width="176" height="56" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="716" y="32" class="note-title" fill="#1d4ed8">00:05 峰值</text>
+      <text x="716" y="52" class="note-body">ss-0 拉升到约 76.6%，刷新流量集中</text>
+    </g>
+    <g>
+      <line x1="1000.0" y1="138.6" x2="920" y2="218" stroke="#64748b" stroke-width="1.5"/>
+      <rect x="710" y="208" width="194" height="52" rx="12" fill="#f0fdf4" stroke="#86efac"/>
+      <text x="726" y="230" class="note-title" fill="#15803d">00:30 恢复基线</text>
+      <text x="726" y="250" class="note-body">两个实例基本回到夜间水平</text>
+    </g>
+  </g>
+</svg>
